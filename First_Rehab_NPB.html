@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Rehabilitation of North Palm Beach — Heal. Strengthen. Thrive.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500;1,600;1,700&family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal-900:#0C2A30;
+  --teal-850:#0E323A;
+  --teal-800:#103A43;
+  --teal-700:#14515B;
+  --teal-eyebrow:#1F7E84;
+  --wellness-900:#13302B;
+  --wellness-800:#1A3B34;
+  --ink:#15313A;
+  --ink-soft:#3C5057;
+  --body-muted:#5C6B6D;
+  --cream:#F3EFE7;
+  --cream-2:#EDE7DB;
+  --sand:#E6DCCB;
+  --line:#DED5C5;
+  --orange:#E89B4F;
+  --orange-deep:#DB8636;
+  --orange-soft:#F0B274;
+  --gold:#D7A33F;
+  --gold-soft:#E3C277;
+  --terracotta:#A4623F;
+  --terracotta-2:#8F5235;
+  --seaglass:#9CC1BB;
+  --seaglass-deep:#5E8E88;
+  --white:#FFFFFF;
+  --shadow-card:0 24px 50px -28px rgba(12,42,48,.45);
+  --shadow-soft:0 18px 40px -26px rgba(12,42,48,.30);
+  --radius:22px;
+  --radius-lg:30px;
+  --maxw:1180px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Mulish',system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:800;line-height:1.06;letter-spacing:-.01em}
+.serif{font-family:'Playfair Display',Georgia,serif}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+.eyebrow{
+  font-family:'Mulish',sans-serif;font-weight:800;font-size:.74rem;
+  letter-spacing:.26em;text-transform:uppercase;
+}
+.section{padding:108px 0;position:relative}
+.center{text-align:center}
+.lead{font-size:1.18rem;color:var(--body-muted);font-weight:400;max-width:680px}
+.center .lead{margin-left:auto;margin-right:auto}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  font-family:'Mulish',sans-serif;font-weight:800;font-size:.82rem;
+  letter-spacing:.12em;text-transform:uppercase;
+  padding:16px 30px;border-radius:60px;cursor:pointer;border:1.5px solid transparent;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s,color .25s,border-color .25s;
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-orange{background:var(--orange);color:#3a2410;box-shadow:0 14px 30px -12px rgba(232,155,79,.85),0 0 0 0 rgba(232,155,79,.5)}
+.btn-orange:hover{background:var(--orange-soft);box-shadow:0 18px 40px -12px rgba(232,155,79,.95)}
+.btn-ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost-light:hover{border-color:#fff;background:rgba(255,255,255,.07)}
+.btn-ghost-teal{background:transparent;color:var(--teal-700);border-color:var(--teal-700)}
+.btn-ghost-teal:hover{background:var(--teal-700);color:#fff}
+.btn-teal{background:var(--teal-700);color:#fff}
+.btn-teal:hover{background:var(--teal-800)}
+.btn-white{background:#fff;color:var(--teal-800)}
+.btn-white:hover{background:#f3f3f3}
+
+/* ---------- logo ---------- */
+.logo{display:inline-flex;flex-direction:column;line-height:.84;letter-spacing:.02em}
+.logo .l1{font-family:'Mulish',sans-serif;font-weight:800;font-size:1.55rem;letter-spacing:.34em}
+.logo .l2{font-family:'Mulish',sans-serif;font-weight:700;font-size:.52rem;letter-spacing:.42em;opacity:.85;margin-top:3px;padding-left:.18em}
+.logo .l1 .x{color:var(--gold)}
+.logo.on-teal{color:var(--seaglass)}
+.logo.on-teal .l1{color:#7FB7BC}
+.logo.on-teal .l1 .x{color:var(--gold)}
+.logo.on-cream .l1{color:var(--teal-700)}
+.logo.on-cream{color:var(--teal-eyebrow)}
+
+/* ---------- header ---------- */
+.header{
+  position:fixed;top:0;left:0;right:0;z-index:90;
+  padding:20px 0;transition:padding .3s,background .3s,box-shadow .3s;
+}
+.header.scrolled{padding:12px 0;background:rgba(13,46,53,.92);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.nav-links{display:flex;align-items:center;gap:26px;list-style:none}
+.nav-links a{
+  font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.86);
+  position:relative;padding:4px 0;transition:color .2s;
+}
+.nav-links a:after{content:"";position:absolute;left:0;bottom:-3px;width:0;height:2px;background:var(--orange);transition:width .25s var(--ease)}
+.nav-links a:hover{color:#fff}
+.nav-links a:hover:after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.nav-cta .btn{padding:12px 22px;font-size:.74rem}
+.hamburger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:8px}
+.hamburger span{display:block;width:26px;height:2px;background:#fff;border-radius:2px;transition:.3s}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;padding:150px 26px 0;overflow:hidden;
+  background:
+    radial-gradient(120% 80% at 50% -10%, #185863 0%, var(--teal-800) 42%, var(--teal-900) 100%);
+}
+.hero-texture{position:absolute;inset:0;opacity:.5;pointer-events:none;
+  background-image:repeating-linear-gradient(125deg, rgba(255,255,255,.035) 0 2px, transparent 2px 26px);}
+.hero-glow{position:absolute;left:50%;top:36%;width:760px;height:760px;transform:translate(-50%,-50%);
+  background:radial-gradient(circle, rgba(232,155,79,.16), transparent 62%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:920px;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:40px}
+.pill{
+  display:inline-flex;align-items:center;gap:.5em;margin:0 auto 30px;
+  border:1px solid rgba(215,163,63,.5);border-radius:60px;padding:11px 24px;
+  color:var(--gold-soft);font-weight:800;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;
+  background:rgba(215,163,63,.06);
+}
+.hero h1{font-size:clamp(3.6rem,11vw,8rem);color:#fff;font-weight:900;letter-spacing:-.02em}
+.hero h1 .orange{color:var(--orange)}
+.hero-sub{margin:30px auto 40px;max-width:660px;color:rgba(233,240,239,.86);font-size:1.22rem;font-weight:300}
+.hero-sub b{font-weight:600;color:#fff}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.scroll-cue{margin-top:54px;color:rgba(255,255,255,.5);font-weight:800;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase}
+.scroll-cue .chev{display:block;margin:14px auto 0;width:14px;height:14px;border-right:2px solid rgba(255,255,255,.5);border-bottom:2px solid rgba(255,255,255,.5);transform:rotate(45deg);animation:bob 1.8s infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(45deg)}50%{transform:translateY(7px) rotate(45deg)}}
+.broll{position:relative;z-index:2;margin:38px auto 0;border:1px dashed rgba(255,255,255,.3);border-radius:8px;padding:9px 22px;
+  color:rgba(255,255,255,.45);font-size:.72rem;letter-spacing:.22em;font-weight:700}
+
+/* stats bar */
+.stats{position:relative;z-index:2;width:100%;background:rgba(8,30,35,.55);backdrop-filter:blur(6px);border-top:1px solid rgba(255,255,255,.08)}
+.stats-grid{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);}
+.stat{padding:26px 20px;text-align:center;border-left:1px solid rgba(255,255,255,.08)}
+.stat:first-child{border-left:none}
+.stat .n{font-family:'Playfair Display',serif;font-weight:800;font-size:1.9rem;color:var(--gold-soft)}
+.stat .l{font-weight:800;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-top:4px}
+
+/* chat launcher */
+.chat-btn{
+  position:fixed;right:22px;bottom:22px;z-index:80;display:inline-flex;align-items:center;gap:10px;
+  background:var(--teal-700);color:#fff;border:none;cursor:pointer;border-radius:60px;padding:13px 22px 13px 14px;
+  font-family:'Mulish',sans-serif;font-weight:800;font-size:.9rem;box-shadow:0 18px 40px -14px rgba(0,0,0,.6);
+  transition:transform .25s var(--ease),background .25s;
+}
+.chat-btn:hover{transform:translateY(-3px);background:var(--teal-800)}
+.chat-btn .dot{width:34px;height:34px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#3a2410}
+
+/* ---------- wave dividers (coastal signature) ---------- */
+.wave{display:block;width:100%;height:70px;line-height:0}
+.wave svg{width:100%;height:100%;display:block}
+
+/* ---------- insurance strip ---------- */
+.ins-strip{background:var(--teal-800);padding:18px 0;position:relative;z-index:3}
+.ins-track{display:flex;align-items:center;gap:0;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ins-marquee{display:flex;gap:0;align-items:center;animation:marq 34s linear infinite;white-space:nowrap}
+.ins-strip:hover .ins-marquee{animation-play-state:paused}
+.ins-item{display:flex;align-items:center;color:rgba(255,255,255,.85);font-weight:700;letter-spacing:.05em;font-size:.96rem;padding:0 30px}
+.ins-item .lead-tag{color:var(--gold);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem}
+.ins-item:after{content:"";width:1px;height:16px;background:rgba(255,255,255,.22);margin-left:30px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ---------- what we offer ---------- */
+.offer{background:linear-gradient(180deg,var(--cream),var(--cream-2));}
+.offer-head{margin-bottom:54px}
+.offer-head h2{font-size:clamp(2.4rem,5vw,3.6rem);color:var(--ink)}
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.svc-card{
+  position:relative;border-radius:var(--radius-lg);overflow:hidden;min-height:430px;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:34px;color:#fff;
+  box-shadow:var(--shadow-card);isolation:isolate;
+}
+.svc-card .bg{position:absolute;inset:0;z-index:-2}
+.svc-card .scrim{position:absolute;inset:0;z-index:-1}
+.svc-pt .bg{background:linear-gradient(150deg,#1d6b76,#0e3a43)}
+.svc-pt .scrim{background:linear-gradient(180deg,rgba(14,58,67,.1) 0%,rgba(12,42,48,.55) 55%,rgba(10,36,42,.92) 100%)}
+.svc-ot .bg{background:linear-gradient(150deg,#b9764c,#7a4226)}
+.svc-ot .scrim{background:linear-gradient(180deg,rgba(122,66,38,.1) 0%,rgba(122,66,38,.5) 55%,rgba(90,46,26,.92) 100%)}
+.svc-hand .bg{background:repeating-linear-gradient(125deg,#c9c0b3 0 14px,#c2b9ab 14px 28px)}
+.svc-hand .scrim{background:linear-gradient(180deg,rgba(140,90,60,0) 30%,rgba(120,72,44,.72) 70%,rgba(100,58,34,.96) 100%)}
+.svc-well .bg{background:repeating-linear-gradient(125deg,#c9c8c0 0 14px,#c1c2ba 14px 28px)}
+.svc-well .scrim{background:linear-gradient(180deg,rgba(21,48,43,0) 30%,rgba(21,48,43,.7) 68%,rgba(15,38,34,.96) 100%)}
+.svc-tag{align-self:flex-start;display:inline-block;padding:7px 16px;border-radius:40px;font-weight:800;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+.svc-pt .svc-tag{background:var(--teal-700)}
+.svc-ot .svc-tag{background:var(--orange);color:#3a2410}
+.svc-hand .svc-tag{background:var(--terracotta)}
+.svc-well .svc-tag{background:var(--seaglass-deep)}
+.svc-card h3{font-size:1.85rem;margin-bottom:12px}
+.svc-card p{color:rgba(255,255,255,.85);font-size:.98rem;margin-bottom:18px;font-weight:300}
+.svc-checks{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin-bottom:24px;list-style:none}
+.svc-checks li{font-size:.9rem;color:rgba(255,255,255,.9)}
+.svc-checks li:before{content:"✓ ";color:var(--gold-soft);font-weight:800}
+.svc-cta{align-self:flex-start;width:100%;justify-content:center}
+.svc-pt .svc-cta,.svc-ot .svc-cta{}
+.svc-exclusive{position:absolute;top:22px;right:22px;z-index:1;background:var(--gold);color:#3a2410;padding:6px 14px;border-radius:40px;font-weight:800;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
+
+/* ---------- continuum ---------- */
+.continuum{background:var(--cream-2);padding-top:30px}
+.cont-line{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:30px}
+.cont-line:before{content:"";position:absolute;top:38px;left:8%;right:8%;height:2px;background:var(--seaglass-deep);opacity:.4}
+.cont-step{text-align:center;position:relative}
+.cont-num{width:76px;height:76px;border-radius:50%;border:2px solid var(--teal-700);background:var(--cream-2);
+  display:grid;place-items:center;margin:0 auto 14px;font-family:'Playfair Display',serif;font-weight:800;font-size:1.7rem;color:var(--teal-700);position:relative;z-index:1}
+.cont-step h4{font-family:'Mulish',sans-serif;font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.cont-step p{font-size:.84rem;color:var(--seaglass-deep);margin-top:4px}
+
+/* ---------- founder / story ---------- */
+.story{background:var(--cream);overflow:hidden}
+.story-grid{display:grid;grid-template-columns:.85fr 1fr;gap:54px;align-items:center}
+.story-photo{position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card);aspect-ratio:4/4.4;
+  background:linear-gradient(160deg,#2f6d4a,#1c4a32)}
+.story-photo .ph-label{position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.55);font-weight:700;letter-spacing:.16em;font-size:.74rem;text-transform:uppercase;text-align:center;padding:20px}
+.story-namecard{position:absolute;left:0;bottom:0;background:rgba(14,50,58,.92);backdrop-filter:blur(4px);padding:20px 26px;border-top-right-radius:18px}
+.story-namecard .nm{font-family:'Playfair Display',serif;font-weight:700;color:#fff;font-size:1.3rem}
+.story-namecard .rl{color:var(--seaglass);font-size:.82rem;font-weight:600;margin-top:2px}
+.story-copy h2{font-size:clamp(2.1rem,4vw,3rem);color:var(--ink);margin-bottom:22px}
+.story-copy p{color:var(--ink-soft);margin-bottom:16px;font-size:1.02rem}
+.story-copy p b{color:var(--ink)}
+.story-stats{display:grid;grid-template-columns:1fr 1fr;gap:24px 30px;margin:30px 0 32px}
+.s-stat .n{font-family:'Playfair Display',serif;font-weight:800;font-size:2.5rem;color:var(--teal-700);line-height:1}
+.s-stat .l{font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--body-muted);margin-top:6px}
+.story-btns{display:flex;flex-wrap:wrap;gap:14px}
+
+/* ---------- body map ---------- */
+.bodymap{background:linear-gradient(180deg,var(--cream-2),var(--cream))}
+.bm-head{margin-bottom:46px}
+.bm-head h2{font-size:clamp(2.2rem,4.6vw,3.4rem)}
+.bm-list{max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.bm-item{background:#fff;border-radius:18px;box-shadow:var(--shadow-soft);overflow:hidden;border:1px solid rgba(222,213,197,.7);transition:box-shadow .25s}
+.bm-item.open{box-shadow:0 30px 60px -30px rgba(12,42,48,.4)}
+.bm-row{display:flex;align-items:center;gap:14px;padding:22px 24px;cursor:pointer;user-select:none}
+.bm-dot{width:13px;height:13px;border-radius:50%;flex-shrink:0;background:var(--teal-700)}
+.bm-dot.ot{background:var(--orange)}
+.bm-dot.both{background:#9a6b8a}
+.bm-name{font-weight:800;font-size:1.12rem;color:var(--ink);flex:1}
+.bm-tag{font-weight:800;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:#fff;padding:5px 13px;border-radius:40px;background:var(--teal-700)}
+.bm-tag.ptot{background:#9a6b8a}
+.bm-tag.otpt{background:var(--orange);color:#3a2410}
+.bm-body{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.bm-body-inner{padding:0 24px 26px 51px}
+.bm-body-inner p{color:var(--ink-soft);margin-bottom:14px}
+.bm-checks{list-style:none;margin-bottom:18px}
+.bm-checks li{color:var(--ink);font-weight:600;padding:3px 0}
+.bm-checks li:before{content:"✓ ";color:var(--orange-deep);font-weight:800}
+
+/* ---------- PT teal section ---------- */
+.pt-sec{background:radial-gradient(120% 90% at 80% 0%, #17545f 0%, var(--teal-800) 50%, var(--teal-900) 100%);color:#fff;position:relative;overflow:hidden}
+.pt-sec .hero-texture{opacity:.4}
+.dark-eyebrow{color:var(--gold-soft)}
+.pt-sec h2{font-size:clamp(2.3rem,5vw,3.6rem);color:#fff;margin:14px 0 18px;max-width:780px}
+.pt-sec .lead{color:rgba(233,240,239,.8)}
+.cardgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px}
+.glass-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:30px;transition:transform .25s var(--ease),background .25s}
+.glass-card:hover{transform:translateY(-4px);background:rgba(255,255,255,.09)}
+.glass-card h3{font-family:'Mulish',sans-serif;font-weight:800;font-size:1.22rem;color:#fff;margin-bottom:10px}
+.glass-card p{color:rgba(233,240,239,.72);font-size:.96rem;margin-bottom:16px;font-weight:300}
+.learn{font-weight:800;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.pt-more{font-family:'Playfair Display',serif;font-style:italic;font-size:1.4rem;color:var(--gold-soft);margin:42px 0 26px}
+.pt-btns{display:flex;flex-wrap:wrap;gap:14px}
+
+/* ---------- OT cream ---------- */
+.ot-sec{background:var(--cream)}
+.ot-sec h2{font-size:clamp(2.3rem,5vw,3.4rem);color:var(--ink)}
+.ot-quote{background:linear-gradient(135deg,#f6ece0,#f1e3d2);border-left:5px solid var(--orange);border-radius:18px;padding:42px 46px;margin:34px 0 50px;box-shadow:var(--shadow-soft)}
+.ot-quote .q1{font-family:'Playfair Display',serif;font-style:italic;font-size:1.5rem;color:var(--ink);line-height:1.4;margin-bottom:20px}
+.ot-quote .q2{font-family:'Playfair Display',serif;font-weight:700;font-size:1.5rem;color:var(--terracotta);line-height:1.3;margin-bottom:14px}
+.ot-quote .qby{color:var(--body-muted);font-weight:600}
+.simple-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.simple-card{background:#fff;border-radius:16px;padding:28px;box-shadow:var(--shadow-soft);border:1px solid rgba(222,213,197,.55);transition:transform .25s var(--ease),box-shadow .25s}
+.simple-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-card)}
+.simple-card h3{font-family:'Mulish',sans-serif;font-weight:800;font-size:1.16rem;color:var(--ink);margin-bottom:8px}
+.simple-card p{color:var(--body-muted);font-size:.95rem}
+
+/* ---------- Hand therapy ---------- */
+.hand-sec{background:linear-gradient(180deg,var(--cream),var(--cream-2))}
+.hand-sec h2{font-size:clamp(2.2rem,4.6vw,3.3rem);color:var(--ink)}
+.hand-intro{max-width:760px;color:var(--ink-soft);font-size:1.05rem;margin:14px 0 46px}
+.hand-intro b{color:var(--ink)}
+.cert-callout{margin-top:38px;background:linear-gradient(140deg,#9c5d3c,#6f3d23);border-radius:var(--radius-lg);padding:44px;color:#fff;box-shadow:var(--shadow-card);position:relative;overflow:hidden}
+.cert-callout .hero-texture{opacity:.18}
+.cert-tag{display:inline-block;background:rgba(255,255,255,.16);padding:7px 16px;border-radius:40px;font-weight:800;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px}
+.cert-callout h3{font-family:'Playfair Display',serif;font-size:1.9rem;margin-bottom:14px}
+.cert-callout p{color:rgba(255,255,255,.88);max-width:760px;font-weight:300;margin-bottom:20px}
+.cert-by{color:rgba(255,255,255,.7);font-weight:600;font-size:.95rem;margin-bottom:24px}
+
+/* ---------- wellness dark ---------- */
+.well-sec{background:radial-gradient(120% 90% at 20% 0%, #1e453d 0%, var(--wellness-800) 50%, var(--wellness-900) 100%);color:#fff;position:relative;overflow:hidden}
+.well-sec .hero-texture{opacity:.3}
+.well-sec h2{font-size:clamp(2.3rem,5vw,3.6rem);color:#fff;margin:14px 0 16px}
+.well-sec .lead{color:rgba(233,240,239,.82)}
+.well-sec .lead i{color:var(--gold-soft)}
+.mem-callout{margin-top:40px;background:linear-gradient(135deg,rgba(94,142,136,.4),rgba(26,59,52,.6));border:1px solid rgba(156,193,187,.25);border-radius:var(--radius-lg);padding:42px}
+.mem-callout .eyebrow{color:var(--gold-soft);margin-bottom:14px;display:block}
+.mem-callout p{color:rgba(233,240,239,.88);font-weight:300;margin-bottom:24px;max-width:760px}
+.mem-btns{display:flex;flex-direction:column;gap:14px}
+
+/* ---------- quote CTA ---------- */
+.quote-cta{position:relative;background:radial-gradient(120% 120% at 50% 30%, #1a5660 0%, var(--teal-800) 55%, var(--teal-900) 100%);color:#fff;text-align:center;padding:130px 26px;overflow:hidden}
+.horizon{position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(180deg,transparent,rgba(94,142,136,.18));pointer-events:none}
+.horizon:before{content:"";position:absolute;left:0;right:0;top:48%;height:1px;background:linear-gradient(90deg,transparent,rgba(156,193,187,.4),transparent)}
+.lighthouse{position:relative;z-index:2;width:34px;height:46px;margin:0 auto 26px}
+.quote-cta h2{position:relative;z-index:2;font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:clamp(2.3rem,6vw,4.4rem);color:#fff}
+.quote-cta .qs{position:relative;z-index:2;color:rgba(233,240,239,.82);font-size:1.12rem;max-width:680px;margin:24px auto 8px;font-weight:300}
+.quote-cta .qloc{position:relative;z-index:2;color:var(--gold-soft);font-weight:600;margin-bottom:32px}
+
+/* ---------- testimonials ---------- */
+.testi{background:radial-gradient(120% 90% at 50% 0%, #15454e 0%, var(--teal-900) 70%);color:#fff;overflow:hidden}
+.testi h2{font-size:clamp(2.2rem,5vw,3.4rem);color:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:30px 0 44px}
+.filter{background:transparent;border:1.5px solid rgba(255,255,255,.2);color:rgba(255,255,255,.8);padding:11px 22px;border-radius:50px;cursor:pointer;font-family:'Mulish',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.04em;transition:.2s}
+.filter:hover{border-color:rgba(255,255,255,.5)}
+.filter.active{background:var(--orange);border-color:var(--orange);color:#3a2410}
+.testi-viewport{overflow:hidden}
+.testi-track{display:flex;gap:24px;transition:transform .5s var(--ease)}
+.testi-card{flex:0 0 calc(50% - 12px);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:34px}
+.testi-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.stars{color:var(--gold);letter-spacing:.1em;font-size:.95rem}
+.t-tag{background:var(--teal-700);color:#fff;font-weight:800;font-size:.64rem;letter-spacing:.1em;padding:4px 11px;border-radius:30px;text-transform:uppercase}
+.quotemark{font-family:'Playfair Display',serif;font-size:2.6rem;color:rgba(255,255,255,.22);line-height:.4;margin:6px 0 4px}
+.testi-card p{color:rgba(233,240,239,.82);font-size:1rem;font-weight:300;margin-bottom:26px;min-height:120px}
+.testi-person{display:flex;align-items:center;gap:14px;border-top:1px solid rgba(255,255,255,.1);padding-top:18px}
+.avatar{width:46px;height:46px;border-radius:50%;background:var(--teal-700);display:grid;place-items:center;font-weight:800;color:#fff;font-size:.9rem}
+.testi-person .pn{font-weight:800;color:#fff}
+.testi-person .pc{color:rgba(233,240,239,.6);font-size:.86rem}
+.testi-foot{display:flex;align-items:center;justify-content:space-between;margin-top:36px;flex-wrap:wrap;gap:20px}
+.dots{display:flex;gap:8px}
+.dot-i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25);cursor:pointer;transition:.2s}
+.dot-i.active{width:26px;border-radius:6px;background:var(--orange)}
+.arrows{display:flex;gap:12px}
+.arrow{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;font-size:1.1rem;transition:.2s}
+.arrow:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.rating-line{text-align:center;margin-top:40px;color:rgba(255,255,255,.85);font-weight:600}
+.rating-line b{color:#fff}
+.rating-line .gstar{color:var(--gold)}
+
+/* ---------- team ---------- */
+.team{background:linear-gradient(180deg,var(--cream),var(--cream-2))}
+.team h2{font-size:clamp(2.2rem,5vw,3.4rem);color:var(--ink)}
+.team .filters .filter{border-color:var(--line);color:var(--ink-soft)}
+.team .filters .filter:hover{border-color:var(--teal-700)}
+.team .filters .filter.active{background:var(--teal-700);border-color:var(--teal-700);color:#fff}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.member{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-soft);transition:transform .25s var(--ease),box-shadow .25s}
+.member:hover{transform:translateY(-5px);box-shadow:var(--shadow-card)}
+.member-photo{aspect-ratio:1/1;background:linear-gradient(160deg,#d7e0dd,#c3d0cc);position:relative}
+.member-photo.has{background:linear-gradient(160deg,#2f6d4a,#1c4a32)}
+.member-photo .ph{position:absolute;inset:0;display:grid;place-items:center;color:rgba(21,49,58,.4);font-weight:700;letter-spacing:.12em;font-size:.7rem;text-transform:uppercase}
+.member-body{padding:24px}
+.m-tag{display:inline-block;font-weight:800;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--teal-700);padding:5px 12px;border-radius:30px;margin-bottom:12px}
+.m-tag.hand{background:var(--terracotta)}
+.m-tag.ot{background:var(--orange);color:#3a2410}
+.member-body h3{font-family:'Mulish',sans-serif;font-weight:800;font-size:1.25rem;color:var(--ink)}
+.m-role{color:var(--teal-700);font-weight:700;font-size:.92rem;margin-top:2px}
+.m-cred{color:var(--body-muted);font-size:.82rem;margin-bottom:12px}
+.member-body p{color:var(--body-muted);font-size:.92rem}
+
+/* ---------- insurance section ---------- */
+.insurance{background:var(--cream-2)}
+.insurance h2{font-size:clamp(2.2rem,4.8vw,3.4rem);color:var(--ink)}
+.ins-logos{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:38px 0 44px}
+.ins-chip{background:#fff;border:1px solid var(--line);border-radius:50px;padding:14px 26px;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow-soft)}
+.ins-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:880px;margin:0 auto}
+.ins-card{border-radius:var(--radius);padding:38px;color:#fff}
+.ins-card.a{background:var(--teal-800)}
+.ins-card.b{background:var(--seaglass-deep)}
+.ins-card h3{font-family:'Mulish',sans-serif;font-weight:800;font-size:1.4rem;margin-bottom:10px}
+.ins-card p{color:rgba(255,255,255,.85);margin-bottom:22px;font-weight:300}
+.ins-note{text-align:center;color:var(--body-muted);font-size:.9rem;margin-top:26px;font-style:italic}
+
+/* ---------- blog ---------- */
+.blog{background:var(--cream)}
+.blog h2{font-size:clamp(2.2rem,5vw,3.4rem);color:var(--ink)}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.post{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-soft);transition:transform .25s var(--ease),box-shadow .25s;display:flex;flex-direction:column}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow-card)}
+.post-img{aspect-ratio:16/10;position:relative;background:repeating-linear-gradient(125deg,#dfe5e2 0 14px,#d7ddda 14px 28px)}
+.post-cat{position:absolute;top:16px;left:16px;font-weight:800;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--teal-700);padding:6px 13px;border-radius:30px}
+.post-cat.ot{background:var(--terracotta)}
+.post-cat.well{background:var(--seaglass-deep)}
+.post-body{padding:26px;display:flex;flex-direction:column;flex:1}
+.post-date{font-weight:800;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--body-muted);margin-bottom:10px}
+.post-body h3{font-family:'Mulish',sans-serif;font-weight:800;font-size:1.16rem;color:var(--ink);line-height:1.3;margin-bottom:10px}
+.post-body p{color:var(--body-muted);font-size:.92rem;flex:1;margin-bottom:16px}
+.post .learn{color:var(--orange-deep)}
+
+/* ---------- podcast ---------- */
+.podcast{background:radial-gradient(120% 90% at 70% 10%, #185863 0%, var(--teal-800) 55%, var(--teal-900) 100%);color:#fff;overflow:hidden}
+.podcast h2{font-size:clamp(2.3rem,5.5vw,3.8rem);color:#fff;margin:10px 0 16px}
+.podcast .lead{color:rgba(233,240,239,.82)}
+.pod-links{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 30px}
+.pod-link{display:inline-flex;align-items:center;gap:8px;border:1.5px solid rgba(255,255,255,.3);border-radius:50px;padding:11px 22px;font-weight:700;font-size:.86rem;transition:.2s}
+.pod-link:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.pod-player{margin-top:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:32px}
+.pod-ep{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.pod-num{font-weight:800;letter-spacing:.1em;color:rgba(255,255,255,.6);font-size:.82rem}
+.pod-now{background:var(--gold);color:#3a2410;font-weight:800;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:30px}
+.pod-player h3{font-family:'Mulish',sans-serif;font-weight:800;font-size:1.4rem;margin-bottom:6px}
+.pod-host{color:rgba(233,240,239,.6);font-size:.9rem;margin-bottom:16px}
+.pod-player p{color:rgba(233,240,239,.82);font-weight:300}
+.pod-bar{display:flex;align-items:center;gap:14px;margin-top:22px}
+.pod-play{width:54px;height:54px;border-radius:50%;background:var(--orange);border:none;cursor:pointer;color:#3a2410;display:grid;place-items:center;font-size:1.2rem;flex-shrink:0;transition:transform .2s}
+.pod-play:hover{transform:scale(1.06)}
+.pod-progress{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.15);position:relative}
+.pod-progress:before{content:"";position:absolute;left:0;top:0;bottom:0;width:18%;border-radius:6px;background:var(--orange)}
+.pod-soon{text-align:center;color:rgba(255,255,255,.5);margin-top:30px;font-size:.92rem}
+
+/* ---------- contact ---------- */
+.contact{background:var(--cream)}
+.contact h2{font-size:clamp(2.2rem,5vw,3.4rem);color:var(--ink)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:48px;align-items:start}
+.map-box{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-soft);position:relative;aspect-ratio:4/3;
+  background:
+    linear-gradient(rgba(156,193,187,.25),rgba(156,193,187,.25)),
+    repeating-linear-gradient(0deg,#d6e2de 0 1px,transparent 1px 40px),
+    repeating-linear-gradient(90deg,#d6e2de 0 1px,transparent 1px 40px),
+    #e4ece9;margin-bottom:26px}
+.map-pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;color:var(--teal-700);font-weight:800;padding:11px 20px;border-radius:50px;box-shadow:var(--shadow-soft);font-size:.86rem}
+.contact-info{list-style:none}
+.contact-info li{display:flex;align-items:flex-start;gap:14px;padding:11px 0;color:var(--ink);font-weight:600;border-bottom:1px solid var(--line)}
+.contact-info .ic{color:var(--teal-700);flex-shrink:0;width:22px;text-align:center}
+.hours{background:#fff;border-radius:18px;box-shadow:var(--shadow-soft);padding:8px 26px;margin-top:24px;border:1px solid var(--line)}
+.hours .hr{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-weight:600}
+.hours .hr:last-child{border-bottom:none}
+.hours .hr .day{color:var(--ink)}
+.hours .hr .closed{color:var(--body-muted)}
+.hours .hr b{color:var(--ink)}
+
+/* form */
+.form-card{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow-card);padding:40px;border:1px solid var(--line)}
+.form-card h3{font-family:'Playfair Display',serif;font-size:1.6rem;margin-bottom:6px;color:var(--ink)}
+.form-card .fsub{color:var(--body-muted);margin-bottom:24px}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;font-size:.82rem;color:var(--ink);margin-bottom:7px}
+.field label .req{color:var(--orange-deep)}
+.field input,.field select,.field textarea{
+  width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:.96rem;color:var(--ink);background:#fdfcf9;transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal-700);box-shadow:0 0 0 3px rgba(20,81,91,.12)}
+.field input.err,.field select.err,.field textarea.err{border-color:#d05a45}
+.field textarea{min-height:104px;resize:vertical}
+.field .msg{font-size:.78rem;color:#d05a45;margin-top:5px;display:none}
+.field .msg.show{display:block}
+.consent{display:flex;gap:12px;align-items:flex-start;margin:8px 0 22px}
+.consent input{width:auto;margin-top:4px;flex-shrink:0;accent-color:var(--teal-700)}
+.consent span{font-size:.84rem;color:var(--body-muted)}
+.form-success{display:none;text-align:center;padding:40px 10px}
+.form-success.show{display:block}
+.form-success .ck{width:64px;height:64px;border-radius:50%;background:var(--teal-700);color:#fff;display:grid;place-items:center;margin:0 auto 18px;font-size:1.8rem}
+.form-success h3{margin-bottom:8px}
+.form-success p{color:var(--body-muted)}
+
+/* ---------- footer ---------- */
+.footer{background:var(--wellness-900);color:#fff;padding:72px 0 30px}
+.foot-top{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand .serif{font-size:1.7rem;color:#fff;margin-top:8px}
+.foot-brand .fsvc{color:rgba(255,255,255,.6);font-size:.92rem;margin-top:4px}
+.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;padding:42px 0}
+.foot-col h4{font-family:'Mulish',sans-serif;font-weight:800;font-size:.92rem;color:#fff;margin-bottom:16px;letter-spacing:.02em}
+.foot-col ul{list-style:none}
+.foot-col li{margin-bottom:10px}
+.foot-col a{color:rgba(255,255,255,.66);font-size:.92rem;transition:color .2s}
+.foot-col a:hover{color:#fff}
+.foot-col a.accent{color:var(--orange);font-weight:700}
+.foot-contact{color:rgba(255,255,255,.66);font-size:.9rem;line-height:1.9}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.5);font-size:.82rem}
+.foot-bottom .socials{display:flex;gap:10px}
+.foot-bottom .soc{width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;font-size:.7rem;font-weight:800;transition:.2s}
+.foot-bottom .soc:hover{background:rgba(255,255,255,.1)}
+.foot-legal{display:flex;gap:18px;flex-wrap:wrap}
+
+/* ---------- reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- mobile menu ---------- */
+.mobile-menu{position:fixed;inset:0;z-index:95;background:var(--teal-900);transform:translateX(100%);transition:transform .4s var(--ease);display:flex;flex-direction:column;padding:90px 30px 30px}
+.mobile-menu.open{transform:none}
+.mobile-menu a{color:#fff;font-family:'Playfair Display',serif;font-size:1.7rem;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.mobile-menu .mm-cta{display:flex;gap:12px;margin-top:24px}
+.mm-close{position:absolute;top:26px;right:26px;background:none;border:none;color:#fff;font-size:2rem;cursor:pointer;line-height:1}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .nav-links,.nav-cta .btn{display:none}
+  .hamburger{display:flex}
+  .header.scrolled .hamburger span{background:#fff}
+  .story-grid,.contact-grid{grid-template-columns:1fr;gap:36px}
+  .team-grid,.blog-grid{grid-template-columns:1fr 1fr}
+  .cont-line{grid-template-columns:repeat(3,1fr);gap:30px 8px}
+  .cont-line:before{display:none}
+  .testi-card{flex:0 0 100%}
+}
+@media(max-width:680px){
+  .section{padding:74px 0}
+  .offer-grid,.cardgrid,.simple-grid,.ins-cards,.team-grid,.blog-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:none}
+  .cont-line{grid-template-columns:1fr 1fr}
+  .story-stats{grid-template-columns:1fr 1fr}
+  .svc-checks{grid-template-columns:1fr}
+  .hero h1{font-size:clamp(3rem,16vw,5rem)}
+  .form-card,.cert-callout,.mem-callout,.ot-quote{padding:28px 22px}
+  .wrap{padding:0 20px}
+  .chat-btn span.lbl{display:none}
+  .chat-btn{padding:13px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo on-teal"><span class="l1">FIR<span class="x">S</span>T</span><span class="l2">REHABILITATION</span></a>
+    <ul class="nav-links">
+      <li><a href="#top">Home</a></li>
+      <li><a href="#pt">Physical Therapy</a></li>
+      <li><a href="#ot">Occupational</a></li>
+      <li><a href="#hand">Hand Therapy</a></li>
+      <li><a href="#wellness">Wellness</a></li>
+      <li><a href="#treat">What We Treat</a></li>
+      <li><a href="#story">About</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#" class="btn btn-ghost-light">Portal</a>
+      <a href="#contact" class="btn btn-orange">Book Now →</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<nav class="mobile-menu" id="mobileMenu">
+  <button class="mm-close" id="mmClose" aria-label="Close menu">×</button>
+  <a href="#top">Home</a>
+  <a href="#pt">Physical Therapy</a>
+  <a href="#ot">Occupational Therapy</a>
+  <a href="#hand">Hand Therapy</a>
+  <a href="#wellness">Wellness</a>
+  <a href="#treat">What We Treat</a>
+  <a href="#story">About</a>
+  <a href="#blog">Blog</a>
+  <a href="#contact">Contact</a>
+  <div class="mm-cta">
+    <a href="#" class="btn btn-ghost-light">Portal</a>
+    <a href="#contact" class="btn btn-orange">Book Now →</a>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-texture"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <span class="pill">Jupiter · Juno Beach · North Palm Beach · PBG</span>
+    <h1>Heal.<br><span class="orange">Strengthen.</span><br>Thrive.</h1>
+    <p class="hero-sub">Physical Therapy · Occupational Therapy · Hand Therapy · Wellness — <b>all under one roof.</b> Healing the Palm Beaches for over 39 years.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-orange">Book PT Appointment</a>
+      <a href="#ot" class="btn btn-ghost-light">Explore OT Services</a>
+      <a href="#wellness" class="btn btn-ghost-light">Join Wellness Program</a>
+    </div>
+    <div class="scroll-cue">Scroll to explore<span class="chev"></span></div>
+    <div class="broll">▶ COASTAL PT B-ROLL · 1920×1080</div>
+  </div>
+  <div class="stats">
+    <div class="stats-grid">
+      <div class="stat"><div class="n">39+</div><div class="l">Years Serving</div></div>
+      <div class="stat"><div class="n">4-in-1</div><div class="l">PT · OT · Hand · Wellness</div></div>
+      <div class="stat"><div class="n">5.0 ★</div><div class="l">Google Rating</div></div>
+      <div class="stat"><div class="n">Same-Day</div><div class="l">Appointments</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSURANCE STRIP ===== -->
+<div class="ins-strip">
+  <div class="ins-track">
+    <div class="ins-marquee" id="insMarquee">
+      <span class="ins-item"><span class="lead-tag">Insurance Accepted</span></span>
+      <span class="ins-item">Medicare</span><span class="ins-item">Aetna</span><span class="ins-item">Blue Cross</span>
+      <span class="ins-item">Tricare</span><span class="ins-item">Humana</span><span class="ins-item">VA</span>
+      <span class="ins-item">Workers' Comp</span><span class="ins-item">Auto</span><span class="ins-item">Cash Pay</span>
+      <span class="ins-item"><span class="lead-tag">Insurance Accepted</span></span>
+      <span class="ins-item">Medicare</span><span class="ins-item">Aetna</span><span class="ins-item">Blue Cross</span>
+      <span class="ins-item">Tricare</span><span class="ins-item">Humana</span><span class="ins-item">VA</span>
+      <span class="ins-item">Workers' Comp</span><span class="ins-item">Auto</span><span class="ins-item">Cash Pay</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== WHAT WE OFFER ===== -->
+<section class="section offer">
+  <div class="wrap">
+    <div class="offer-head center reveal">
+      <span class="eyebrow" style="color:var(--teal-eyebrow)">What We Offer</span>
+      <h2 style="margin:14px 0 16px">One Clinic. Four Pathways.</h2>
+      <p class="lead">From your first appointment to lifelong wellness — we're with you every step.</p>
+    </div>
+    <div class="offer-grid">
+      <article class="svc-card svc-pt reveal">
+        <div class="bg"></div><div class="scrim"></div>
+        <span class="svc-tag">Physical Therapy</span>
+        <h3>Restore Movement.<br>Eliminate Pain.</h3>
+        <p>Expert, hands-on physical therapy for pain, injuries, and post-surgical recovery — personalized from day one.</p>
+        <ul class="svc-checks"><li>Post-Surgical Rehab</li><li>Back &amp; Neck Pain</li><li>Sports Injuries</li><li>Auto &amp; Work Injuries</li><li>Balance &amp; Neuro Rehab</li></ul>
+        <a href="#pt" class="btn btn-orange svc-cta">Explore Physical Therapy →</a>
+      </article>
+      <article class="svc-card svc-ot reveal">
+        <div class="bg"></div><div class="scrim"></div>
+        <span class="svc-tag">Occupational Therapy</span>
+        <h3>Reclaim the Activities That Matter.</h3>
+        <p>From dressing and cooking to returning to work — OT restores your independence and quality of daily life.</p>
+        <ul class="svc-checks"><li>ADL &amp; Daily Life Skills</li><li>Hand &amp; Upper Extremity</li><li>Post-Stroke Recovery</li><li>Cognitive Rehab</li><li>Ergonomics &amp; Equipment</li></ul>
+        <a href="#ot" class="btn btn-white svc-cta">Explore Occupational Therapy →</a>
+      </article>
+      <article class="svc-card svc-hand reveal">
+        <div class="bg"></div><div class="scrim"></div>
+        <span class="svc-tag">Hand Therapy</span>
+        <h3>Restore Function to Your Hands.</h3>
+        <p>Certified hand therapy for the wrist, hand, and upper extremity — one of the most precise and specialized areas of rehabilitation.</p>
+        <ul class="svc-checks"><li>Carpal Tunnel &amp; Nerve</li><li>Tendon &amp; Fracture Rehab</li><li>Arthritis Management</li><li>Custom Splinting</li><li>Lymphedema Therapy</li></ul>
+        <a href="#hand" class="btn btn-white svc-cta">Explore Hand Therapy →</a>
+      </article>
+      <article class="svc-card svc-well reveal">
+        <div class="bg"></div><div class="scrim"></div>
+        <span class="svc-exclusive">Exclusive</span>
+        <span class="svc-tag">Wellness &amp; Gym</span>
+        <h3>Recovery Doesn't Stop at Discharge.</h3>
+        <p>The Palm Beaches' only clinic where PT &amp; OT patients seamlessly transition into an on-site wellness program.</p>
+        <ul class="svc-checks"><li>Personal Training</li><li>Group Fitness Classes</li><li>Post-Rehab Exercise</li><li>Senior Functional Fitness</li><li>Sports Performance</li></ul>
+        <a href="#wellness" class="btn btn-white svc-cta">Explore Wellness &amp; Gym →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTINUUM ===== -->
+<section class="section continuum">
+  <div class="wrap center">
+    <span class="eyebrow reveal" style="color:var(--teal-eyebrow)">The First Rehab Continuum of Care</span>
+    <div class="cont-line reveal">
+      <div class="cont-step"><div class="cont-num">1</div><h4>Pain / Injury</h4><p>It starts here</p></div>
+      <div class="cont-step"><div class="cont-num">2</div><h4>Evaluation</h4><p>We find the root cause</p></div>
+      <div class="cont-step"><div class="cont-num">3</div><h4>Therapy</h4><p>Hands-on, personalized care</p></div>
+      <div class="cont-step"><div class="cont-num">4</div><h4>Graduation</h4><p>Pain-free &amp; functional</p></div>
+      <div class="cont-step"><div class="cont-num">5</div><h4>Wellness</h4><p>Keep getting stronger</p></div>
+      <div class="cont-step"><div class="cont-num">6</div><h4>Thriving</h4><p>Living your best life</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- coastal wave divider -->
+<div class="wave" style="background:var(--cream-2)"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,70 480,10 720,30 C960,50 1200,75 1440,35 L1440,70 L0,70 Z" fill="#F3EFE7"/></svg></div>
+
+<!-- ===== STORY / FOUNDER ===== -->
+<section class="section story" id="story">
+  <div class="wrap">
+    <div class="story-grid">
+      <div class="story-photo reveal">
+        <div class="ph-label">David Kashuba, Ph.D.<br><span style="opacity:.7;font-weight:400">[ Founder portrait — drop firstrehabnpb.com photo here ]</span></div>
+        <div class="story-namecard">
+          <div class="nm">David Kashuba, Ph.D.</div>
+          <div class="rl">Founder &amp; CEO · 39+ Years</div>
+        </div>
+      </div>
+      <div class="story-copy reveal">
+        <span class="eyebrow" style="color:var(--teal-eyebrow)">Our Story</span>
+        <h2>Four Decades of Healing, Led by One Vision.</h2>
+        <p>First Rehabilitation was founded by <b>David Kashuba, Ph.D.</b> — a therapist whose name has become synonymous with results across the Palm Beaches. Across a career spanning more than 39 years, David has personally treated over 80,000 patients, developing a distinctive, hands-on approach that still defines our clinic today.</p>
+        <p>His philosophy is simple but rare: every patient is seen, known, and guided personally. David and his team build a plan of care around each individual — coordinating directly with surgeons and physicians to maximize every recovery. It's care that treats the person, not just the diagnosis.</p>
+        <p>Today, First Rehabilitation is the only clinic in the Palm Beaches to bring Physical Therapy, Occupational Therapy, certified Hand Therapy, and a full on-site Wellness Program together under one roof — a complete continuum of care for Jupiter, Juno Beach, North Palm Beach, Palm Beach Gardens, and Tequesta.</p>
+        <div class="story-stats">
+          <div class="s-stat"><div class="n" data-count="39" data-suffix="+">0</div><div class="l">Years in Practice</div></div>
+          <div class="s-stat"><div class="n" data-count="4">0</div><div class="l">Programs, One Roof</div></div>
+          <div class="s-stat"><div class="n" data-count="99" data-suffix="%">0</div><div class="l">Patient Satisfaction</div></div>
+          <div class="s-stat"><div class="n" data-count="80000" data-suffix="+">0</div><div class="l">Patients Treated</div></div>
+        </div>
+        <div class="story-btns">
+          <a href="#team" class="btn btn-teal">Meet Our Team →</a>
+          <a href="#" class="btn btn-ghost-teal">Our Full Story →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHAT WE TREAT / BODY MAP ===== -->
+<section class="section bodymap" id="treat">
+  <div class="wrap">
+    <div class="bm-head center reveal">
+      <span class="eyebrow" style="color:var(--teal-eyebrow)">Where Does It Hurt?</span>
+      <h2 style="margin:14px 0 14px">We Treat Pain From Head to Toe</h2>
+      <p class="lead">Tap any area to learn exactly how we treat it.</p>
+    </div>
+    <div class="bm-list reveal" id="bmList">
+      <!-- items injected by JS for brevity & consistency -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== PHYSICAL THERAPY ===== -->
+<section class="section pt-sec" id="pt">
+  <div class="hero-texture"></div>
+  <div class="wrap">
+    <span class="eyebrow dark-eyebrow reveal">Physical Therapy</span>
+    <h2 class="reveal">Expert Hands. Personalized Plans. Real Results.</h2>
+    <p class="lead reveal">Hands-on, one-on-one physical therapy for the full spectrum of musculoskeletal and neurological conditions — right here in North Palm Beach, minutes from the Jupiter Lighthouse.</p>
+    <div class="cardgrid">
+      <div class="glass-card reveal"><h3>Back &amp; Spine Pain</h3><p>Disc herniation, sciatica, stenosis &amp; chronic low-back strain.</p><a href="#" class="learn">Learn More →</a></div>
+      <div class="glass-card reveal"><h3>Shoulder &amp; Rotator Cuff</h3><p>Tears, frozen shoulder, impingement &amp; post-op recovery.</p><a href="#" class="learn">Learn More →</a></div>
+      <div class="glass-card reveal"><h3>Post-Surgical Rehab</h3><p>Structured recovery for every procedure and every stage.</p><a href="#" class="learn">Learn More →</a></div>
+      <div class="glass-card reveal"><h3>Sports Injuries</h3><p>Return-to-sport programming for weekend warriors &amp; athletes.</p><a href="#" class="learn">Learn More →</a></div>
+      <div class="glass-card reveal"><h3>Neurological Rehab</h3><p>Stroke, MS &amp; Parkinson's — restoring strength and control.</p><a href="#" class="learn">Learn More →</a></div>
+      <div class="glass-card reveal"><h3>Balance &amp; Fall Prevention</h3><p>Vestibular therapy and stability for confident movement.</p><a href="#" class="learn">Learn More →</a></div>
+    </div>
+    <p class="pt-more reveal">And 15+ more conditions — if you hurt, we help.</p>
+    <div class="pt-btns reveal">
+      <a href="#contact" class="btn btn-orange">Book a Free PT Screening →</a>
+      <a href="#" class="btn btn-ghost-light">See All Conditions →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OCCUPATIONAL THERAPY ===== -->
+<section class="section ot-sec" id="ot">
+  <div class="wrap">
+    <span class="eyebrow reveal" style="color:var(--terracotta)">Occupational Therapy</span>
+    <h2 class="reveal" style="margin:14px 0">Get Back to Doing What You Love</h2>
+    <div class="ot-quote reveal">
+      <p class="q1">Occupational therapy helps you regain the everyday activities that define your independence — from getting dressed and preparing a meal to returning to work, driving, or playing with your grandchildren.</p>
+      <p class="q2">If physical therapy heals your body, occupational therapy restores your life.</p>
+      <p class="qby">— The First Rehab OT Team</p>
+    </div>
+    <div class="simple-grid">
+      <div class="simple-card reveal"><h3>ADL Training</h3><p>Daily living skills, independence at home.</p></div>
+      <div class="simple-card reveal"><h3>Hand &amp; Upper Extremity</h3><p>Fine motor, grip, post-fracture &amp; post-surgical.</p></div>
+      <div class="simple-card reveal"><h3>Post-Stroke Rehab</h3><p>Regain motor function and daily independence.</p></div>
+      <div class="simple-card reveal"><h3>Cognitive Rehabilitation</h3><p>Memory, attention &amp; processing after injury.</p></div>
+      <div class="simple-card reveal"><h3>Ergonomics</h3><p>Workplace setup &amp; repetitive-strain prevention.</p></div>
+      <div class="simple-card reveal"><h3>Adaptive Equipment</h3><p>Training on tools and home modifications.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HAND THERAPY ===== -->
+<section class="section hand-sec" id="hand">
+  <div class="wrap">
+    <span class="eyebrow reveal" style="color:var(--terracotta)">Hand Therapy</span>
+    <h2 class="reveal" style="margin:14px 0 12px">Specialized Care for the Hand, Wrist &amp; Arm</h2>
+    <p class="hand-intro reveal">Hand therapy is a highly specialized field requiring advanced training and certification. Led by <b>Laura Drumm, MS, OTR/L, CHT, CLT</b>, a Certified Hand Therapist and Certified Lymphedema Therapist, our program restores strength, dexterity, and function to the most intricate part of the body.</p>
+    <div class="simple-grid" style="grid-template-columns:1fr 1fr">
+      <div class="simple-card reveal"><h3>Carpal Tunnel Syndrome</h3><p>Conservative care and post-surgical recovery for median nerve compression.</p></div>
+      <div class="simple-card reveal"><h3>Tendon &amp; Ligament Injuries</h3><p>Repairs, lacerations, and overuse injuries of the hand and wrist.</p></div>
+      <div class="simple-card reveal"><h3>Fractures &amp; Post-Surgical</h3><p>Guided recovery for wrist, hand, and finger fractures and procedures.</p></div>
+      <div class="simple-card reveal"><h3>Arthritis Management</h3><p>Joint protection, pain relief, and strategies to keep you doing what you love.</p></div>
+      <div class="simple-card reveal"><h3>Trigger Finger &amp; Tendonitis</h3><p>Targeted treatment to restore smooth, pain-free movement.</p></div>
+      <div class="simple-card reveal"><h3>Custom Orthotics &amp; Splinting</h3><p>Fabricated on-site to protect, support, and speed healing.</p></div>
+      <div class="simple-card reveal"><h3>Nerve Injuries</h3><p>Sensory re-education and strengthening after nerve damage or repair.</p></div>
+      <div class="simple-card reveal"><h3>Lymphedema Therapy</h3><p>Certified treatment to reduce swelling and restore comfort and function.</p></div>
+    </div>
+    <div class="cert-callout reveal">
+      <div class="hero-texture"></div>
+      <span class="cert-tag">Certified Hand Therapist</span>
+      <h3>Why Certification Matters</h3>
+      <p>A Certified Hand Therapist (CHT) has completed thousands of hours of specialized practice and rigorous testing — the highest credential in upper-extremity rehabilitation. It's the difference between general therapy and true expertise for your hands.</p>
+      <p class="cert-by">— Laura Drumm, MS, OTR/L, CHT, CLT · Director of Hand Therapy</p>
+      <a href="#contact" class="btn btn-white">Book a Hand Therapy Evaluation →</a>
+    </div>
+  </div>
+</section>
+
+<!-- coastal wave into dark wellness -->
+<div class="wave" style="background:var(--cream-2)"><svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,35 C240,5 480,60 720,40 C960,20 1200,5 1440,40 L1440,70 L0,70 Z" fill="#13302B"/></svg></div>
+
+<!-- ===== WELLNESS & GYM ===== -->
+<section class="section well-sec" id="wellness" style="padding-top:60px">
+  <div class="hero-texture"></div>
+  <div class="wrap">
+    <span class="eyebrow dark-eyebrow reveal">Wellness &amp; Gym</span>
+    <h2 class="reveal">The Bridge From Recovery to Your Best Self.</h2>
+    <p class="lead reveal">Most clinics say goodbye at discharge. We say: now the real work begins. The Palm Beaches' only clinic offering PT, OT, Hand Therapy, <i>and</i> a full on-site wellness program — under one roof.</p>
+    <div class="cardgrid">
+      <div class="glass-card reveal"><h3>Personal Training</h3><p>One-on-one sessions built for your post-rehab needs. The same clinical team that healed you, now trains you.</p></div>
+      <div class="glass-card reveal"><h3>Group Fitness</h3><p>Small, medically-informed classes with a community feel — strength, cardio &amp; functional movement.</p></div>
+      <div class="glass-card reveal"><h3>Senior Wellness</h3><p>Functional fitness for active aging. Fall prevention, balance, strength &amp; vitality — because 70 is the new 50.</p></div>
+      <div class="glass-card reveal"><h3>Sports Performance</h3><p>Once you've recovered, why stop? Help for Jupiter's golfers, pickleball players &amp; athletes to reach new peaks.</p></div>
+    </div>
+    <div class="mem-callout reveal">
+      <span class="eyebrow">Annual Wellness Membership</span>
+      <p>Seamlessly continue your care with the same expert team — no referrals, no new-patient intake, just results. Ask about annual plans with unlimited gym access and discounted personal training.</p>
+      <div class="mem-btns">
+        <a href="#contact" class="btn btn-white" style="justify-content:center">Explore Membership Options</a>
+        <a href="#contact" class="btn btn-ghost-light" style="justify-content:center">Book a Training Session</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUOTE CTA ===== -->
+<section class="quote-cta">
+  <div class="hero-texture"></div>
+  <div class="horizon"></div>
+  <svg class="lighthouse" viewBox="0 0 34 46" fill="none">
+    <path d="M13 14h8l2 28H11z" fill="#E89B4F"/>
+    <rect x="12" y="20" width="10" height="4" fill="#0C2A30"/>
+    <rect x="12" y="30" width="10" height="4" fill="#0C2A30"/>
+    <path d="M13 14h8l-1-5h-6z" fill="#D7A33F"/>
+    <circle cx="17" cy="6" r="3" fill="#E3C277"/>
+    <path d="M17 6 L31 2 M17 6 L31 10" stroke="#E3C277" stroke-width="1" opacity=".6"/>
+  </svg>
+  <h2>"Life is too short to live in pain."</h2>
+  <p class="qs">Serving Jupiter, Juno Beach, North Palm Beach, Palm Beach Gardens &amp; Tequesta for over 39 years.</p>
+  <p class="qloc">Just minutes from the Jupiter Lighthouse — on US-1</p>
+  <a href="#contact" class="btn btn-orange" style="position:relative;z-index:2">Start Your Recovery Today →</a>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testi">
+  <div class="wrap center">
+    <span class="eyebrow reveal" style="color:var(--gold-soft)">Patient Stories</span>
+    <h2 class="reveal" style="margin:14px 0">What Our Community Is Saying</h2>
+    <div class="filters reveal" id="testiFilters">
+      <button class="filter active" data-f="all">All ✦</button>
+      <button class="filter" data-f="pt">Physical Therapy</button>
+      <button class="filter" data-f="ot">Occupational Therapy</button>
+      <button class="filter" data-f="well">Wellness</button>
+    </div>
+    <div class="testi-viewport reveal">
+      <div class="testi-track" id="testiTrack"></div>
+    </div>
+    <div class="testi-foot">
+      <div class="dots" id="testiDots"></div>
+      <div class="arrows">
+        <button class="arrow" id="tPrev" aria-label="Previous">←</button>
+        <button class="arrow" id="tNext" aria-label="Next">→</button>
+      </div>
+    </div>
+    <p class="rating-line reveal"><span class="gstar">★</span> <b>5.0</b> · Based on 100+ Google Reviews</p>
+    <div class="center" style="margin-top:18px"><a href="#" class="btn btn-ghost-light">Read All Reviews →</a></div>
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section class="section team" id="team">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow" style="color:var(--teal-eyebrow)">Our Team</span>
+      <h2 style="margin:14px 0">The Experts Behind Every Recovery</h2>
+    </div>
+    <div class="filters reveal" id="teamFilters">
+      <button class="filter active" data-f="all">All</button>
+      <button class="filter" data-f="lead">Leadership</button>
+      <button class="filter" data-f="pt">Physical Therapy</button>
+      <button class="filter" data-f="ot">Occupational Therapy</button>
+      <button class="filter" data-f="hand">Hand Therapy</button>
+    </div>
+    <div class="team-grid" id="teamGrid"></div>
+  </div>
+</section>
+
+<!-- ===== INSURANCE ===== -->
+<section class="section insurance">
+  <div class="wrap center">
+    <span class="eyebrow reveal" style="color:var(--teal-eyebrow)">Insurance</span>
+    <h2 class="reveal" style="margin:14px 0 14px">We Handle the Insurance. You Focus on Healing.</h2>
+    <p class="lead reveal">PT and OT are covered by most major plans. We verify your benefits — free of charge — before your first visit. No surprises. No stress.</p>
+    <div class="ins-logos reveal">
+      <span class="ins-chip">Medicare</span><span class="ins-chip">Aetna</span><span class="ins-chip">Blue Cross</span>
+      <span class="ins-chip">Tricare</span><span class="ins-chip">Humana</span><span class="ins-chip">VA</span>
+      <span class="ins-chip">Workers' Comp</span><span class="ins-chip">Auto</span><span class="ins-chip">Cash Pay</span>
+    </div>
+    <div class="ins-cards">
+      <div class="ins-card a reveal" style="text-align:left">
+        <h3>Have Insurance?</h3>
+        <p>We'll verify your benefits for free before your first visit.</p>
+        <a href="#contact" class="btn btn-white">Verify My Benefits →</a>
+      </div>
+      <div class="ins-card b reveal" style="text-align:left">
+        <h3>Self-Pay or Wellness</h3>
+        <p>Competitive self-pay rates available. Wellness memberships are private-pay.</p>
+        <a href="#contact" class="btn btn-white">Ask About Rates →</a>
+      </div>
+    </div>
+    <p class="ins-note reveal">Note: Wellness gym memberships &amp; personal training are private-pay and not covered by insurance.</p>
+  </div>
+</section>
+
+<!-- ===== BLOG ===== -->
+<section class="section blog" id="blog">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow" style="color:var(--teal-eyebrow)">From Our Clinic</span>
+      <h2 style="margin:14px 0">Education, Tips &amp; Local Health News</h2>
+    </div>
+    <div class="filters reveal" id="blogFilters">
+      <button class="filter active" data-f="all">All</button>
+      <button class="filter" data-f="pt">Physical Therapy</button>
+      <button class="filter" data-f="ot">Occupational Therapy</button>
+      <button class="filter" data-f="well">Wellness</button>
+    </div>
+    <div class="blog-grid" id="blogGrid"></div>
+  </div>
+</section>
+
+<!-- ===== PODCAST ===== -->
+<section class="section podcast">
+  <div class="hero-texture"></div>
+  <div class="wrap">
+    <span class="eyebrow dark-eyebrow reveal">Now Available</span>
+    <h2 class="reveal">The First Rehab Podcast</h2>
+    <p class="lead reveal">Heal. Move. Thrive. Real talk on recovery, wellness, and living your best life in the Palm Beaches. New episodes every week.</p>
+    <div class="pod-links reveal">
+      <a href="#" class="pod-link">Spotify</a>
+      <a href="#" class="pod-link">Apple Podcasts</a>
+      <a href="#" class="pod-link">YouTube</a>
+    </div>
+    <a href="#" class="btn btn-white reveal" style="margin-bottom:6px">Explore All Episodes →</a>
+    <div class="pod-player reveal">
+      <div class="pod-ep"><span class="pod-num">EP. 01</span><span class="pod-now">Now Playing</span></div>
+      <h3>Pain to Power — Show 1: Overview</h3>
+      <p class="pod-host">Hosted by First Rehabilitation · North Palm Beach</p>
+      <p>The debut episode of the Pain to Power podcast — meet the team and hear the philosophy behind nearly four decades of helping the Palm Beaches heal, strengthen, and thrive.</p>
+      <div class="pod-bar">
+        <button class="pod-play" aria-label="Play episode">▶</button>
+        <div class="pod-progress"></div>
+        <span style="font-size:.82rem;color:rgba(255,255,255,.6)">3:42 / 21:08</span>
+      </div>
+    </div>
+    <p class="pod-soon">More episodes coming soon.</p>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow" style="color:var(--teal-eyebrow)">Get In Touch</span>
+      <h2 style="margin:14px 0">We're Ready When You Are</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="map-box">
+          <span class="map-pin">📍 733 US Highway 1, STE 2A</span>
+        </div>
+        <ul class="contact-info">
+          <li><span class="ic">📍</span><span>733 US Highway 1, STE 2A, North Palm Beach, FL 33408</span></li>
+          <li><span class="ic">📞</span><a href="tel:5616244263">(561) 624-4263</a></li>
+          <li><span class="ic">🖨</span><span>Fax (561) 840-4234</span></li>
+          <li><span class="ic">✉</span><a href="mailto:firstrehabnpb@gmail.com">firstrehabnpb@gmail.com</a></li>
+        </ul>
+        <div class="hours">
+          <div class="hr"><span class="day">Mon–Fri</span><b>8:00 AM – 5:00 PM</b></div>
+          <div class="hr"><span class="day">Saturday</span><b>8:00 AM – 1:00 PM</b></div>
+          <div class="hr"><span class="day closed">Sunday</span><span class="closed">Closed</span></div>
+        </div>
+        <a href="https://maps.google.com/?q=733+US+Highway+1+STE+2A+North+Palm+Beach+FL+33408" target="_blank" class="btn btn-ghost-teal" style="margin-top:20px">View on Google Maps →</a>
+      </div>
+
+      <div class="reveal">
+        <div class="form-card">
+          <form id="bookForm" novalidate>
+            <h3>Request an Appointment</h3>
+            <p class="fsub">Tell us a little about you and we'll reach out — usually same day.</p>
+            <div class="field">
+              <label>Full Name <span class="req">*</span></label>
+              <input type="text" name="name" placeholder="Your name">
+              <span class="msg">Please enter your name.</span>
+            </div>
+            <div class="field">
+              <label>Phone <span class="req">*</span></label>
+              <input type="tel" name="phone" placeholder="(561) 000-0000">
+              <span class="msg">Please enter a valid phone number.</span>
+            </div>
+            <div class="field">
+              <label>Email <span class="req">*</span></label>
+              <input type="email" name="email" placeholder="you@email.com">
+              <span class="msg">Please enter a valid email.</span>
+            </div>
+            <div class="field">
+              <label>I'm interested in <span class="req">*</span></label>
+              <select name="service">
+                <option value="">Select a service…</option>
+                <option>Physical Therapy</option>
+                <option>Occupational Therapy</option>
+                <option>Hand Therapy</option>
+                <option>Wellness &amp; Gym</option>
+                <option>Verify Insurance Benefits</option>
+              </select>
+              <span class="msg">Please select a service.</span>
+            </div>
+            <div class="field">
+              <label>My condition or goal <span class="req">*</span></label>
+              <textarea name="goal" placeholder="e.g., knee pain after surgery, ADL help after a stroke, continue training after PT…"></textarea>
+              <span class="msg">Please tell us a bit about your goal.</span>
+            </div>
+            <label class="consent">
+              <input type="checkbox" name="consent">
+              <span>I consent to being contacted by First Rehabilitation of North Palm Beach. My information is private, HIPAA-compliant, and will never be sold.</span>
+            </label>
+            <span class="msg" id="consentMsg" style="margin:-14px 0 14px">Please confirm consent to continue.</span>
+            <button type="submit" class="btn btn-orange" style="width:100%;justify-content:center">Send My Message →</button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="ck">✓</div>
+            <h3>Message sent!</h3>
+            <p>Thank you — our team will reach out shortly, usually the same day. For anything urgent, call (561) 624-4263.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#top" class="logo on-teal"><span class="l1">FIR<span class="x">S</span>T</span><span class="l2">REHABILITATION</span></a>
+        <div class="serif">Healing the Palm Beaches Since 1985.</div>
+        <div class="fsvc">Physical Therapy · Occupational Therapy · Hand Therapy · Wellness</div>
+      </div>
+      <a href="#contact" class="btn btn-orange">Book Now →</a>
+    </div>
+    <div class="foot-cols">
+      <div class="foot-col">
+        <h4>Physical Therapy</h4>
+        <ul>
+          <li><a href="#pt">Back &amp; Spine Pain</a></li>
+          <li><a href="#pt">Shoulder Pain</a></li>
+          <li><a href="#pt">Post-Surgical Rehab</a></li>
+          <li><a href="#pt">Sports Injuries</a></li>
+          <li><a href="#pt">Auto &amp; Work Injuries</a></li>
+          <li><a href="#treat" class="accent">View All Conditions →</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Occupational Therapy</h4>
+        <ul>
+          <li><a href="#ot">ADL Training</a></li>
+          <li><a href="#ot">Hand &amp; Upper Extremity</a></li>
+          <li><a href="#ot">Post-Stroke Rehab</a></li>
+          <li><a href="#ot">Cognitive Rehabilitation</a></li>
+          <li><a href="#ot">Ergonomics</a></li>
+          <li><a href="#ot" class="accent">Explore OT Services →</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>First Rehab NPB</h4>
+        <ul>
+          <li><a href="#story">About Us</a></li>
+          <li><a href="#team">Meet the Team</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#">Podcast</a></li>
+          <li><a href="#contact">Insurance &amp; Billing</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#" class="accent">Patient Portal ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-contact" style="padding-bottom:24px">
+      733 US Highway 1, STE 2A, North Palm Beach, FL 33408 · (561) 624-4263 · Fax (561) 840-4234<br>
+      firstrehabnpb@gmail.com · Mon–Fri 8a–5p · Sat 8a–1p
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 First Rehabilitation of North Palm Beach. All Rights Reserved.</span>
+      <div class="foot-legal">
+        <a href="#">Privacy Policy</a><a href="#">HIPAA Notice</a><a href="#">ADA Statement</a>
+      </div>
+      <div class="socials">
+        <a href="#" class="soc">IG</a><a href="#" class="soc">FB</a><a href="#" class="soc">IN</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== CHAT LAUNCHER ===== -->
+<button class="chat-btn" id="chatBtn"><span class="dot">💬</span><span class="lbl">Chat with us</span></button>
+
+<script>
+/* ---------- header scroll ---------- */
+const header=document.getElementById('header');
+window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>40));
+
+/* ---------- mobile menu ---------- */
+const mm=document.getElementById('mobileMenu');
+document.getElementById('hamburger').onclick=()=>mm.classList.add('open');
+document.getElementById('mmClose').onclick=()=>mm.classList.remove('open');
+mm.querySelectorAll('a').forEach(a=>a.onclick=()=>mm.classList.remove('open'));
+
+/* ---------- chat launcher ---------- */
+document.getElementById('chatBtn').onclick=()=>{
+  document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+};
+
+/* ---------- body map data + accordion ---------- */
+const bm=[
+  {n:'Head & Neck',t:'PT',c:'pt'},
+  {n:'Shoulder',t:'PT',c:'pt'},
+  {n:'Elbow & Arm',t:'PT + OT',c:'both'},
+  {n:'Wrist & Hand',t:'OT + PT',c:'ot'},
+  {n:'Upper Back & Thoracic',t:'PT',c:'pt'},
+  {n:'Lower Back & Spine',t:'PT',c:'pt',open:true,
+    p:'Lumbar disc herniation, sciatica and SI-joint dysfunction are the most common reasons people seek PT. We find the true driver — not just the symptom.',
+    checks:['Manual therapy & traction','Core & spinal stabilization','Sciatic nerve mobilization']},
+  {n:'Hip & Pelvis',t:'PT',c:'pt'},
+  {n:'Knee',t:'PT',c:'pt'},
+  {n:'Lower Leg & Calf',t:'PT',c:'pt'},
+  {n:'Ankle & Foot',t:'PT',c:'pt'},
+  {n:'Neurological & Full Body',t:'PT + OT',c:'both'}
+];
+const tagClass={'PT':'','PT + OT':'ptot','OT + PT':'otpt'};
+const bmList=document.getElementById('bmList');
+bm.forEach((it)=>{
+  const open=it.open?'open':'';
+  const body=it.p?`<div class="bm-body"><div class="bm-body-inner"><p>${it.p}</p><ul class="bm-checks">${it.checks.map(c=>`<li>${c}</li>`).join('')}</ul><a href="#contact" class="btn btn-orange">Book for This →</a></div></div>`:'';
+  bmList.insertAdjacentHTML('beforeend',
+    `<div class="bm-item ${open}">
+      <div class="bm-row"><span class="bm-dot ${it.c}"></span><span class="bm-name">${it.n}</span><span class="bm-tag ${tagClass[it.t]}">${it.t}</span></div>
+      ${body}
+    </div>`);
+});
+bmList.querySelectorAll('.bm-row').forEach(row=>{
+  row.onclick=()=>{
+    const item=row.parentElement;
+    const body=item.querySelector('.bm-body');
+    if(!body)return;
+    const isOpen=item.classList.contains('open');
+    bmList.querySelectorAll('.bm-item').forEach(i=>{i.classList.remove('open');const b=i.querySelector('.bm-body');if(b)b.style.maxHeight=null;});
+    if(!isOpen){item.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+  };
+});
+// init open one
+const openItem=bmList.querySelector('.bm-item.open .bm-body');
+if(openItem)openItem.style.maxHeight=openItem.scrollHeight+'px';
+
+/* ---------- testimonials ---------- */
+const testimonials=[
+  {f:'pt',tag:'PT',q:'After my ACL surgery I was terrified I\'d never run again. The team had me crossing the finish line at the Jupiter Medical 5K just 8 months later. They gave me my life back.',n:'Sarah M.',loc:'Jupiter',cond:'ACL Surgery Rehab',i:'SM'},
+  {f:'pt',tag:'PT',q:'I\'d dealt with low back pain for years. After just 6 weeks at First Rehab I was back on the course at PGA National — pain-free for the first time in a decade.',n:'Robert K.',loc:'Palm Beach Gardens',cond:'Chronic Low Back Pain',i:'RK'},
+  {f:'ot',tag:'OT',q:'After my stroke, simple things felt impossible. Joni helped me get dressed, cook, and write again. I drove myself to my granddaughter\'s recital — I cried the whole way.',n:'Eleanor T.',loc:'Juno Beach',cond:'Post-Stroke OT',i:'ET'},
+  {f:'ot',tag:'Hand',q:'My carpal tunnel was so bad I couldn\'t hold a coffee cup. Laura\'s custom splint and therapy meant I never even needed surgery. Back to painting again.',n:'Maria G.',loc:'Tequesta',cond:'Carpal Tunnel / Hand Therapy',i:'MG'},
+  {f:'well',tag:'Wellness',q:'I came in for a shoulder, but I stayed for the gym. The same team that rehabbed me now trains me twice a week. At 68, I\'m stronger than I was at 50.',n:'Dennis P.',loc:'North Palm Beach',cond:'Wellness Membership',i:'DP'},
+  {f:'well',tag:'Wellness',q:'The senior fitness class is the highlight of my week. Everyone knows my history, my balance is better, and I haven\'t had a fall since I joined. Worth every penny.',n:'Carol B.',loc:'Jupiter',cond:'Senior Wellness',i:'CB'}
+];
+const track=document.getElementById('testiTrack');
+const dotsWrap=document.getElementById('testiDots');
+let tFiltered=[...testimonials], tIndex=0, perView=window.innerWidth<=980?1:2;
+function renderTesti(){
+  track.innerHTML=tFiltered.map(t=>`
+    <div class="testi-card">
+      <div class="testi-top"><span class="stars">★★★★★</span><span class="t-tag">${t.tag}</span></div>
+      <div class="quotemark">"</div>
+      <p>${t.q}</p>
+      <div class="testi-person"><span class="avatar">${t.i}</span><div><div class="pn">${t.n} · ${t.loc}</div><div class="pc">${t.cond}</div></div></div>
+    </div>`).join('');
+  const pages=Math.max(1,tFiltered.length-perView+1);
+  dotsWrap.innerHTML='';
+  for(let i=0;i<pages;i++){const d=document.createElement('span');d.className='dot-i'+(i===0?' active':'');d.onclick=()=>{tIndex=i;updateTesti();};dotsWrap.appendChild(d);}
+  tIndex=0;updateTesti();
+}
+function updateTesti(){
+  const card=track.querySelector('.testi-card');
+  if(!card)return;
+  const gap=24, w=card.offsetWidth+gap;
+  const maxIdx=Math.max(0,tFiltered.length-perView);
+  tIndex=Math.min(tIndex,maxIdx);
+  track.style.transform=`translateX(${-tIndex*w}px)`;
+  dotsWrap.querySelectorAll('.dot-i').forEach((d,i)=>d.classList.toggle('active',i===tIndex));
+}
+document.getElementById('tNext').onclick=()=>{tIndex=Math.min(tIndex+1,Math.max(0,tFiltered.length-perView));updateTesti();};
+document.getElementById('tPrev').onclick=()=>{tIndex=Math.max(tIndex-1,0);updateTesti();};
+document.getElementById('testiFilters').querySelectorAll('.filter').forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll('#testiFilters .filter').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    const f=b.dataset.f;
+    tFiltered=f==='all'?[...testimonials]:testimonials.filter(t=>t.f===f);
+    if(!tFiltered.length)tFiltered=[...testimonials];
+    renderTesti();
+  };
+});
+renderTesti();
+let autoT=setInterval(()=>{const max=Math.max(0,tFiltered.length-perView);tIndex=tIndex>=max?0:tIndex+1;updateTesti();},5500);
+document.querySelector('.testi-viewport').addEventListener('mouseenter',()=>clearInterval(autoT));
+window.addEventListener('resize',()=>{const np=window.innerWidth<=980?1:2;if(np!==perView){perView=np;renderTesti();}});
+
+/* ---------- team ---------- */
+const team=[
+  {f:'lead',cat:'Leadership',cls:'',n:'David Kashuba',role:'Chief Executive Officer & Occupational Therapist',cred:'Ph.D',has:true,bio:'Founder, CEO, and a practicing occupational therapist, David has built First Rehabilitation into one of the most trusted names for rehabilitation across the Palm Beaches — personally shaping our approach to complete, patient-centered care.'},
+  {f:'lead',cat:'Leadership',cls:'',n:'Nick Kashuba',role:'Chief Operating Officer',cred:'',has:false,bio:'As COO, Nick keeps First Rehabilitation running smoothly so our clinical team can focus on what matters most — delivering exceptional care to every patient.'},
+  {f:'pt',cat:'Physical Therapy',cls:'',n:'Logan Van Sant',role:'Physical Therapist',cred:'',has:false,bio:'Physical therapist focused on orthopedic and sports rehabilitation — helping patients move better, recover faster, and get back to the activities they love.'},
+  {f:'pt',cat:'Physical Therapy',cls:'',n:'Kayla Dorsey',role:'Physical Therapist',cred:'PT, DPT',has:false,bio:'Doctor of Physical Therapy specializing in orthopedic, hip, and post-operative rehabilitation — guiding patients back to full strength, faster.'},
+  {f:'hand',cat:'Hand Therapy',cls:'hand',n:'Laura Drumm',role:'Director of Hand Therapy',cred:'MS, OTR/L, CHT, CLT',has:false,bio:'A Certified Hand Therapist and Lymphedema Specialist, Laura directs one of the most precise and demanding areas of rehabilitation — restoring function to the hand, wrist, and upper extremity.'},
+  {f:'ot',cat:'Occupational Therapy',cls:'ot',n:'Joni Janik',role:'Occupational Therapist',cred:'OT',has:false,bio:'Occupational therapist dedicated to restoring independence in the everyday activities that define quality of life — from daily living skills to returning to work.'}
+];
+const teamGrid=document.getElementById('teamGrid');
+function renderTeam(filter='all'){
+  const list=filter==='all'?team:team.filter(m=>m.f===filter);
+  teamGrid.innerHTML=list.map(m=>`
+    <article class="member">
+      <div class="member-photo ${m.has?'has':''}"><span class="ph">${m.has?'David Kashuba — drop photo':'Photo coming soon'}</span></div>
+      <div class="member-body">
+        <span class="m-tag ${m.cls}">${m.cat}</span>
+        <h3>${m.n}</h3>
+        <div class="m-role">${m.role}</div>
+        ${m.cred?`<div class="m-cred">${m.cred}</div>`:'<div class="m-cred">&nbsp;</div>'}
+        <p>${m.bio}</p>
+      </div>
+    </article>`).join('');
+}
+document.getElementById('teamFilters').querySelectorAll('.filter').forEach(b=>{
+  b.onclick=()=>{document.querySelectorAll('#teamFilters .filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderTeam(b.dataset.f);};
+});
+renderTeam();
+
+/* ---------- blog ---------- */
+const posts=[
+  {f:'pt',cat:'Physical Therapy',cls:'',date:'June 4, 2026',title:'5 Signs Your Back Pain Needs Physical Therapy (Not Just Rest)',ex:'A nagging ache after a long day, a sharp twinge on the golf course — how do you know when it\'s time to stop waiting it out? Here are 5 clear signs from our clinic…'},
+  {f:'ot',cat:'Occupational Therapy',cls:'ot',date:'May 22, 2026',title:'What Is Occupational Therapy? The Most Misunderstood Service in Healthcare',ex:'When people hear "occupational therapy," they think of job training. But OT is something far more profound — and far more life-changing. Here\'s what you need to know…'},
+  {f:'well',cat:'Wellness',cls:'well',date:'May 9, 2026',title:'Why Our Wellness Program Is North Palm Beach\'s Best-Kept Secret',ex:'Most members discovered us the same way — as PT patients who didn\'t want to lose their progress. What they found was a gym where everyone knows your medical history…'}
+];
+const blogGrid=document.getElementById('blogGrid');
+function renderBlog(filter='all'){
+  const list=filter==='all'?posts:posts.filter(p=>p.f===filter);
+  blogGrid.innerHTML=list.map(p=>`
+    <article class="post">
+      <div class="post-img"><span class="post-cat ${p.cls}">${p.cat}</span></div>
+      <div class="post-body">
+        <div class="post-date">${p.date}</div>
+        <h3>${p.title}</h3>
+        <p>${p.ex}</p>
+        <a href="#" class="learn">Read More →</a>
+      </div>
+    </article>`).join('');
+}
+document.getElementById('blogFilters').querySelectorAll('.filter').forEach(b=>{
+  b.onclick=()=>{document.querySelectorAll('#blogFilters .filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderBlog(b.dataset.f);};
+});
+renderBlog();
+
+/* ---------- form validation ---------- */
+const form=document.getElementById('bookForm');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  let ok=true;
+  const check=(name,test)=>{
+    const el=form.querySelector(`[name="${name}"]`);
+    const field=el.closest('.field');
+    const valid=test(el.value);
+    if(field){field.querySelector('.msg').classList.toggle('show',!valid);el.classList.toggle('err',!valid);}
+    if(!valid)ok=false;
+  };
+  check('name',v=>v.trim().length>1);
+  check('phone',v=>v.replace(/\D/g,'').length>=10);
+  check('email',v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v));
+  check('service',v=>v!=='');
+  check('goal',v=>v.trim().length>3);
+  const consent=form.querySelector('[name="consent"]');
+  const cmsg=document.getElementById('consentMsg');
+  if(!consent.checked){cmsg.classList.add('show');ok=false;}else{cmsg.classList.remove('show');}
+  if(ok){
+    form.style.display='none';
+    document.getElementById('formSuccess').classList.add('show');
+  }
+});
+
+/* ---------- scroll reveal ---------- */
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- animated counters ---------- */
+const counters=document.querySelectorAll('[data-count]');
+const cObs=new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      const el=en.target, target=+el.dataset.count, suffix=el.dataset.suffix||'';
+      let cur=0; const step=target/60;
+      const tick=()=>{
+        cur+=step;
+        if(cur<target){el.textContent=Math.floor(cur).toLocaleString()+suffix;requestAnimationFrame(tick);}
+        else el.textContent=target.toLocaleString()+suffix;
+      };
+      tick();cObs.unobserve(el);
+    }
+  });
+},{threshold:.5});
+counters.forEach(c=>cObs.observe(c));
+
+/* reduced motion */
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+}
+</script>
+</body>
+</html>
